@@ -1,4 +1,4 @@
-[README.md](https://github.com/user-attachments/files/36250312/README.md)# Ronin Radio
+# Ronin Radio
 
 **Your own music, your own radio, with your friends.**
 Ronin Radio turns your Windows PC into a private music server. Your PC holds and plays your music files; your phone and your friends listen through it, at home or anywhere. No subscriptions, no ads, no algorithm deciding what you hear.
@@ -79,12 +79,28 @@ Before you install, here's the honest picture:
 - **Music videos:** name a video like its song (`Lucid Dreams.mp3` + `Lucid Dreams.mp4`) and it plays big, **in sync with the music**.
 - **Subtitles:** a CC button (or press **C**) turns them on and off, with a language picker. Put `Song.srt` or `Song.en.vtt` next to a video.
 
-### 🍿 Watch party <sup>Test</sup>
+### 🍿 Watch party
 - Watch together, **in sync**: YouTube, Vimeo, video files, live streams (.m3u8), or an **API or web page link**. Your PC finds the video in what it returns.
 - **Full control** for whoever runs it: play, pause, ±10 s, speed for everyone, loop, an **Up next** queue, and **give control** to someone else. Everyone sets their own volume and subtitles.
 - **Video library:** ☆ star videos into **★ My favorites**, browse the **Crew library**, and start a party from any poster.
 - Each person's device plays the video straight from the source. Nothing is downloaded or re-hosted.
-- Streaming services with copy protection (Netflix, Disney+ and so on) **can't** play here.
+- **Share your Tablet:** everyone sees and hears your Tablet live. Pick Data saver, Normal (720p), HD (1080p) or Smooth (1080p 60); each friend can lower the picture just for themselves. One person shares at a time. Only the Tablet's sound goes out.
+- Streaming services with copy protection (Netflix, Disney+, Prime Video, Max and so on) **can't** play here or be shared: friends would see black.
+
+### 🎨 Ronin Design Studio
+- **Presets from 1999 to 2006**, one flagship for each year: Beige Box, Liquid Chrome, Hillside Multimedia, Classic Deck, Water Glass, Digital Stereo, Cyber Console and Web Gloss. Each changes the layout, the parts and the materials, so Ronin Radio looks like a different program.
+- **Edit the player:** click any part (album art, song info, buttons, visualizer, up next, stickers) and change its shape, depth, border, material, background, reflection, shadow and glow. Album art can be a CD, flat art or vinyl. Song info can be a green LCD, a segment screen or a chrome plate. Buttons can be gel, chrome, pixel, rubber, neon and more.
+- **Nine editors:** Layout, Materials, 2D Editor (corners, borders, scanlines, grain, CRT), 3D Editor, Lighting (one light for shine and shadows), Typography (pixel, LCD, segment, rounded…), Background (12 era backgrounds), Visualizers and Motion.
+- **Mix anything:** "Borrow from…" copies one part, one editor or the layout from any preset. Undo and redo.
+- **Your designs:** save, start from scratch, and share or import design files. Design files only hold settings, never code, so a friend's design is safe to open.
+
+### 📺 Tablet
+- A browser in its own window with a home screen of your channels (YouTube, Netflix, Twitch… or your own). Sign in to **your own** accounts and stay signed in. In the main menu on every PC with the app, the host's and friends'.
+- **The whole Design Studio:** era presets, **Edit the Tablet** (click any part: top bar, clock, search, widgets, channel tiles, dock), Materials, 2D, Lighting, Typography, Background, Motion, 3D, Borrow from…, undo.
+- **Follow my Ronin Radio design** keeps the Tablet matching the app, live.
+- **Layout:** Grid, Rows or Dock; small, medium or large tiles; wide, square or round; widgets you can show, size and reorder; **tile pictures** (a screenshot of each site).
+- **Shared history:** your crew sees the titles of what you watch (Crew → 📺 On the Tablet). Pause it, delete entries, or clear it. Sign-in, account and payment pages are never shared.
+- **🎮 Xbox controller:** left stick moves the pointer, A clicks, B goes back, right stick scrolls, X plays/pauses, Y goes home.
 
 ### 📊 My stats
 - Time listened, plays, songs, artists, your day **streak** and Crew Radio time, for 7 days, 30 days, a year or all time.
