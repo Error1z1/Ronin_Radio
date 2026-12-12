@@ -98,9 +98,17 @@ Before you install, here's the honest picture:
 - A browser in its own window with a home screen of your channels (YouTube, Netflix, Twitch… or your own). Sign in to **your own** accounts and stay signed in. In the main menu on every PC with the app, the host's and friends'.
 - **The whole Design Studio:** era presets, **Edit the Tablet** (click any part: top bar, clock, search, widgets, channel tiles, dock), Materials, 2D, Lighting, Typography, Background, Motion, 3D, Borrow from…, undo.
 - **Follow my Ronin Radio design** keeps the Tablet matching the app, live.
+- **Its own window, or inside Ronin Radio:** as a tab with your Design Studio outline that you can move, resize, fill, shrink to a chip or pop out.
 - **Layout:** Grid, Rows or Dock; small, medium or large tiles; wide, square or round; widgets you can show, size and reorder; **tile pictures** (a screenshot of each site).
 - **Shared history:** your crew sees the titles of what you watch (Crew → 📺 On the Tablet). Pause it, delete entries, or clear it. Sign-in, account and payment pages are never shared.
 - **🎮 Xbox controller:** left stick moves the pointer, A clicks, B goes back, right stick scrolls, X plays/pauses, Y goes home.
+
+### 🎚 Ronin Studio (new in 13.0)
+A separate mode for your **whole PC's sound**, outside the radio. It's **off until you turn it on**, and more is on the way. Open it from the menu or the tray.
+- **The Mixer**, a replacement for VoiceMeeter Banana: 5 inputs (mics, cables, or what's playing on any device) into 5 outputs. **A1–A3** go to headphones and speakers; **B1–B2** go to virtual cables that Discord, OBS and VRChat use as a mic.
+- Per input: fader, pan, gate, compressor, bass/mid/treble, low cut, mono, solo, mute and live meters. Per output: limiter, mono, mute and a 10-band EQ with presets.
+- **Echo protection:** an input can't be sent back into the device it came from.
+- Needs a virtual cable you install yourself, for example the free [VB-CABLE](https://vb-audio.com/Cable/). Ronin Studio never installs drivers. Windows only.
 
 ### 📊 My stats
 - Time listened, plays, songs, artists, your day **streak** and Crew Radio time, for 7 days, 30 days, a year or all time.
