@@ -14,7 +14,7 @@ Before you install, here's the honest picture:
 | | |
 |---|---|
 | **What runs it** | A Windows 10 or 11 PC. It's the "station": your music lives on it and it has to be on (with Ronin Radio open, even just in the tray) for anyone to listen. |
-| **Phones** | iPhone and Android use it as a web app you add to the Home Screen. Nothing to install from an app store. |
+| **Phones** | iPhone, Android and **Chromebooks** use it as a web app you add to the Home Screen. Nothing to install from an app store. A phone listens through a PC: yours or your crew's. |
 | **Your music** | Your own files: MP3, M4A, AAC, FLAC, WAV, OGG, OPUS. Videos: MP4, M4V, WEBM, MOV. Ronin Radio doesn't sell or stream music from anywhere else. |
 | **Away from home** | Uses [Tailscale](https://tailscale.com/download) (free) to connect privately. Each friend uses their own free account; you share just your one PC with them. |
 | **Who can get in** | Only people you invite. Crews are private and invite-only. |
@@ -63,7 +63,10 @@ Before you install, here's the honest picture:
 ### 👥 Crew (your friends)
 - **Invites** that work once: on the same Wi-Fi, or anywhere with Tailscale. Watch your invite go from "waiting" to "someone is joining…" to your friend popping into the list.
 - **Chat** with reactions, and notes when someone adds songs, requests a song or starts a watch party.
-- **Your music, two ways:** 🔒 **My music** is just for you, with **no limit**. 👥 **Shared with the crew** is for everyone, up to 5 GB each. Add songs or whole folders, or drag them onto the window.
+- **Your music on your own PC (new in 15.5):** each friend adds their own folders in Ronin Radio on their PC. The music **stays there** and the crew streams it live. Share **just me**, **everything** or **picked folders**, and any single song on or off. If a PC is off, its songs say so and come back by themselves.
+- **Add to my library (new in 15.5):** copy a crew song into your own music on your PC. Owners can turn this off for their songs.
+- **Drops (new in 15.5):** put out a few songs as a drop. Friends play it, save it, hide it, or keep it out of their radio.
+- **Uploads, two ways:** 🔒 **My music** is just for you, with **no limit**. 👥 **Shared with the crew** is for everyone, up to 5 GB each. Add songs or whole folders, or drag them onto the window.
 - **Whose music you hear:** turn off anyone's music, just for you. Nobody is told.
 - **Go offline:** one tap and it's only your own music, until you come back.
 - **Listening activity:** see what friends are playing now and lately (or turn yours off).
@@ -74,6 +77,8 @@ Before you install, here's the honest picture:
 ### 📡 Crew Radio
 - One live station everyone hears **at the same moment**, like real radio.
 - **Song requests:** tuned in? Request a song and it plays next for everyone. Up next shows who asked for what.
+- **Fair mix (new in 15.5):** takes turns between everyone's music, so one big library doesn't drown out the rest. Leave anyone's music or any drop out of your radio, just for you.
+- **🎧 DJ booth (new in 15.5):** take the booth and play your set. **Pass the aux** rotates the turn after a few songs. While a DJ is on, requests go to the DJ to accept. **Reactions and shoutouts** show live for everyone.
 
 ### 🎬 Videos
 - **Music videos:** name a video like its song (`Lucid Dreams.mp3` + `Lucid Dreams.mp4`) and it plays big, **in sync with the music**.
@@ -84,7 +89,7 @@ Before you install, here's the honest picture:
 - **Full control** for whoever runs it: play, pause, ±10 s, speed for everyone, loop, an **Up next** queue, and **give control** to someone else. Everyone sets their own volume and subtitles.
 - **Video library:** ☆ star videos into **★ My favorites**, browse the **Crew library**, and start a party from any poster.
 - Each person's device plays the video straight from the source. Nothing is downloaded or re-hosted.
-- **Share your Tablet:** everyone sees and hears your Tablet live. Pick Data saver, Normal (720p), HD (1080p) or Smooth (1080p 60); each friend can lower the picture just for themselves. One person shares at a time. Only the Tablet's sound goes out.
+- **Share your Kokoro:** everyone sees and hears your Kokoro live. Pick Data saver, Normal (720p), HD (1080p) or Smooth (1080p 60); each friend can lower the picture just for themselves. One person shares at a time. Only Kokoro's sound goes out.
 - Streaming services with copy protection (Netflix, Disney+, Prime Video, Max and so on) **can't** play here or be shared: friends would see black.
 
 ### 🎨 Ronin Design Studio
@@ -94,21 +99,34 @@ Before you install, here's the honest picture:
 - **Mix anything:** "Borrow from…" copies one part, one editor or the layout from any preset. Undo and redo.
 - **Your designs:** save, start from scratch, and share or import design files. Design files only hold settings, never code, so a friend's design is safe to open.
 
-### 📺 Tablet
+### 心 Kokoro (the Tablet, renamed in 15.0)
+- **Applications (new in 15.0):** your PC's apps in Kokoro. **Favorites** and your own groups (Daily, Creative, Gaming, Utilities to start), **Recent** (real launches, with dates and counts), **Running** (each window, apart from background processes) and **All**.
+  - Finds your apps by itself: Start menu, Microsoft Store, desktop shortcuts, plus portable programs you add or open. Each program shows once, and keeps its favorite, groups and tile through updates, moves and reinstalls.
+  - Click to open or switch to it; right-click (or press and hold) for New window, Close, Force close, Rename, Category and tags, Hide, Details, Show file location and Uninstall (through Windows).
+  - Tiles: size, shape, look, name, animation and your own icon. Drag to reorder or move between groups. Search by name, program file, category or tag.
+  - **Private:** only on this PC, never for your crew. No window contents or keystrokes, ever. Pause, leave apps out, choose how long history is kept, or hide window titles. It checks less often while a fullscreen game is on.
+- **3D Room (bigger in 16.0):** Kokoro as a room you build. Your app tiles, channels and widgets work just like flat Kokoro.
+  - **Room designs:** Night Loft, Gaming Bedroom, Rooftop, Tatami Room, Club and Classic. Ready-made: Music Room, Gaming Room, Creative Workspace, Rooftop Cinema and Club Night.
+  - **Time and weather:** day, sunset or night; clear, rain, thunderstorm or **snow that piles up** on everything while it falls (and frosts the windows).
+  - **More than 30 things to add:** furniture, tech, decor, lights (neon signs with your words, LED strips, lamps) and living things. Colors and materials for each; your own pictures and GIFs on posters and frames.
+  - **Projector and TV:** play YouTube, Twitch, Vimeo, a video link or your own videos. Click to watch and the room dims. Copy-protected services open full screen in Kokoro instead.
+  - **Looks:** surfaces with real depth, soft shadows, lamp light on the floor and walls, a film look for each room.
+  - **Walk** in first person, or look around with the mouse. Graphics: **Ultra**, High, Medium, Low or **Lightweight** (for gaming).
+  - **3D room / Flat** switches any time; your apps, favorites and widgets are the same in both.
+- **Kokoro's icon:** use any picture or GIF for its window and taskbar button, and add a **Kokoro** desktop shortcut that opens straight into it.
 - A browser in its own window with a home screen of your channels (YouTube, Netflix, Twitch… or your own). Sign in to **your own** accounts and stay signed in. In the main menu on every PC with the app, the host's and friends'.
-- **The whole Design Studio:** era presets, **Edit the Tablet** (click any part: top bar, clock, search, widgets, channel tiles, dock), Materials, 2D, Lighting, Typography, Background, Motion, 3D, Borrow from…, undo.
-- **Follow my Ronin Radio design** keeps the Tablet matching the app, live.
+- **The whole Design Studio:** era presets, **Edit Kokoro** (click any part: top bar, clock, search, widgets, channel tiles, dock), Materials, 2D, Lighting, Typography, Background, Motion, 3D, Borrow from…, undo.
+- **Follow my Ronin Radio design** keeps Kokoro matching the app, live.
 - **Its own window, or inside Ronin Radio:** as a tab with your Design Studio outline that you can move, resize, fill, shrink to a chip or pop out.
 - **Layout:** Grid, Rows or Dock; small, medium or large tiles; wide, square or round; widgets you can show, size and reorder; **tile pictures** (a screenshot of each site).
-- **Shared history:** your crew sees the titles of what you watch (Crew → 📺 On the Tablet). Pause it, delete entries, or clear it. Sign-in, account and payment pages are never shared.
+- **Shared history:** your crew sees the titles of what you watch (Crew → 📺 On Kokoro). Pause it, delete entries, or clear it. Sign-in, account and payment pages are never shared.
 - **🎮 Xbox controller:** left stick moves the pointer, A clicks, B goes back, right stick scrolls, X plays/pauses, Y goes home.
 
-### 🎚 Ronin Studio (new in 13.0)
-A separate mode for your **whole PC's sound**, outside the radio. It's **off until you turn it on**, and more is on the way. Open it from the menu or the tray.
-- **The Mixer**, a replacement for VoiceMeeter Banana: 5 inputs (mics, cables, or what's playing on any device) into 5 outputs. **A1–A3** go to headphones and speakers; **B1–B2** go to virtual cables that Discord, OBS and VRChat use as a mic.
-- Per input: fader, pan, gate, compressor, bass/mid/treble, low cut, mono, solo, mute and live meters. Per output: limiter, mono, mute and a 10-band EQ with presets.
-- **Echo protection:** an input can't be sent back into the device it came from.
-- Needs a virtual cable you install yourself, for example the free [VB-CABLE](https://vb-audio.com/Cable/). Ronin Studio never installs drivers. Windows only.
+### 🕹 Whole programs (new in 14.0)
+Some years in the Design Studio aren't just a look: Ronin Radio becomes **that program**, with your music, queue and crew underneath.
+- **Skin Deck 99:** a skinned desktop player with a green LCD, live spectrum, a working 10-band EQ and your queue as a playlist, on a 1999 desktop with a Start menu.
+- **Gloss 06:** a real **3D CD** and jewel case with your album art, a rainbow that moves as the disc turns, on a wet floor in the rain.
+- **Weather for any design:** rain, snow and a wet floor. Rain and snow fall behind the player, with drops on the glass in front. The 3D CD works on the usual player too.
 
 ### 📊 My stats
 - Time listened, plays, songs, artists, your day **streak** and Crew Radio time, for 7 days, 30 days, a year or all time.
@@ -119,6 +137,8 @@ A separate mode for your **whole PC's sound**, outside the radio. It's **off unt
 - Add to your Home Screen and it opens like a real app, already signed in.
 - **Keeps playing with the screen locked** and shows on the lock screen.
 - **No signal?** Phones save upcoming songs ahead of time to keep playing through dead zones.
+- **Save for offline (new in 15.5):** keep songs and drops on your phone for good. If the owner stops sharing, they leave your phone too.
+- **Chromebooks (new in 15.5):** join like a phone: Tailscale from the Play Store, the invite link in Chrome, then Install.
 
 ### 🌍 Away from home
 - **Get ready for friends:** one screen that checks Tailscale, the secure link and Windows Firewall, and fixes them in one go.
