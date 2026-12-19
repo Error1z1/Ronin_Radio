@@ -3,7 +3,7 @@
 **Your own music, your own radio, with your friends.**
 Ronin Radio turns your Windows PC into a private music server. Your PC holds and plays your music files; your phone and your friends listen through it, at home or anywhere. No subscriptions, no ads, no algorithm deciding what you hear.
 
-**[⬇ Download Ronin Radio for Windows](https://github.com/Error1z1/Ronin_Radio/releases/latest/download/Ronin-Radio-Setup.exe)** · [All versions](https://github.com/Error1z1/Ronin_Radio/releases)
+**[⬇ Download Ronin Radio v18 for Windows](https://github.com/Error1z1/Ronin_Radio/releases/download/v18/Ronin-Radio-Setup.exe)** · [Windows ZIP](https://github.com/Error1z1/Ronin_Radio/releases/download/v18/Ronin_Radio_v18.0_Windows.zip) · [Release notes](https://github.com/Error1z1/Ronin_Radio/releases/tag/v18) · [All versions](https://github.com/Error1z1/Ronin_Radio/releases)
 
 ---
 
@@ -27,7 +27,7 @@ Before you install, here's the honest picture:
 
 ## Getting started
 
-1. **Download** [Ronin-Radio-Setup.exe](https://github.com/Error1z1/Ronin_Radio/releases/latest/download/Ronin-Radio-Setup.exe) and run it.
+1. **Download** [Ronin-Radio-Setup.exe](https://github.com/Error1z1/Ronin_Radio/releases/download/v18/Ronin-Radio-Setup.exe) and run it.
 2. **Choose how you'll listen:**
    - **Use my own music:** pick your music folders. Ronin Radio scans them and you're playing in seconds.
    - **Join a friend's crew:** paste the invite link they sent you. Ronin Radio joins by itself with your name and picture.
